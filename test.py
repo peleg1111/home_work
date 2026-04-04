@@ -62,7 +62,7 @@ def display_results(results, filename):
 def scan_file(files):
     url = "https://www.virustotal.com/api/v3/files"
     headers = {
-        "x-apikey": "003d1104f7c6843f74e00dba113b64c6d25cabba608dd2e01bec7283ddae34d9"
+        "x-apikey": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
     }
 
     for f in files:
